@@ -14,11 +14,10 @@ A Next.js 16 app (App Router, Turbopack, React 19, Tailwind CSS 4, shadcn/ui) th
 - **Do NOT modify files in `components/ui/`** — these are stock shadcn/ui components.
 - **Do NOT inline Agora SDK imports at file top level** — `agora-rtc-sdk-ng` and `agora-rtm` require browser APIs and crash SSR. They must be dynamically imported inside async functions.
 - **Do NOT add transcripts to the chat UI on RTM send** — the agent echoes them back via the RTC stream-message listener, so they appear automatically.
-- **Copy `public/agora.svg` as-is** — it's the Agora logo referenced in the header. Do not regenerate or substitute with a placeholder.
 
 ## Assets
 
-- **`public/agora.svg`** — The Agora logo. **You MUST use this exact SVG content** — do not generate, approximate, or substitute:
+- **`public/agora.svg`** — The Agora logo used in the header. **Write this exact SVG to `public/agora.svg`** — do not generate, approximate, or substitute:
 
 ```svg
 <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
